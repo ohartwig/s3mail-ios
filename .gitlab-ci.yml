@@ -112,19 +112,17 @@ include:
   # The app itself ships through the App Store, so there is no github-release
   # job.
   #
-  # GITHUB_MIRROR_TOKEN is a fine-grained token with contents:write on the
-  # mirror repository, the one stored secret this project has.
+  # The push token is a GitHub App installation token minted per job by
+  # OpenBao (token-source openbao); nothing is stored in GitLab.
   - component: ${CI_SERVER_HOST}/devops/ci-cd-components/extension-clean-export/github-mirror@1
     inputs:
       stage: .post
       mirror-target: 'ohartwig/s3mail-ios'
-      mirror-token-var: 'GITHUB_MIRROR_TOKEN'
+      token-source: openbao
       strip-paths: ['CLAUDE.md', '.claude', '.gitlab']
       keep-tags: 'v*'
       prune: 'true'
       rules-config:
-        - if: $GITHUB_MIRROR_TOKEN == null
-          when: never
         # push, web and api: a run started by hand on main mirrors too - the
         # first fill of the repository on GitHub was exactly that.
         - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH && ($CI_PIPELINE_SOURCE == "push" || $CI_PIPELINE_SOURCE == "web" || $CI_PIPELINE_SOURCE == "api")
