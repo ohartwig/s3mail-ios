@@ -1,3 +1,13 @@
+## [1.2.34](https://git.ole-hartwig.eu/development/s3mail/ios/compare/v1.2.33...v1.2.34) (2026-12-17)
+
+### :bug: Fixes
+
+* **deps:** update module github.com/ohartwig/s3mail to v1.6.43 ([abe238e](https://git.ole-hartwig.eu/development/s3mail/ios/commit/abe238e18bec665abbb76a95234f0d2f47c1d893))
+
+### :repeat: Continuous Integrations
+
+* GitHub token for the mirror from OpenBao ([b3d98cb](https://git.ole-hartwig.eu/development/s3mail/ios/commit/b3d98cb26be1672a6f576081b61694edf15e64e8))
+
 ## [1.2.33](https://git.ole-hartwig.eu/development/s3mail/ios/compare/v1.2.32...v1.2.33) (2026-11-28)
 
 ### :bug: Fixes
