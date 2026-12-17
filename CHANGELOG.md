@@ -1,3 +1,9 @@
+## [1.2.35](https://git.ole-hartwig.eu/development/s3mail/ios/compare/v1.2.34...v1.2.35) (2026-12-17)
+
+### :bug: Fixes
+
+* **deps:** update module github.com/aws/aws-sdk-go-v2 to v1.51.0 ([a8f1593](https://git.ole-hartwig.eu/development/s3mail/ios/commit/a8f159391fd387aa14000311cbbd5cbdd9563b9c))
+
 ## [1.2.34](https://git.ole-hartwig.eu/development/s3mail/ios/compare/v1.2.33...v1.2.34) (2026-12-17)
 
 ### :bug: Fixes
