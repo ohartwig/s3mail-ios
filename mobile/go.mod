@@ -22,7 +22,7 @@ go 1.27.0
 
 require (
 	github.com/aws/aws-sdk-go-v2 v1.48.2
-	github.com/ohartwig/s3mail v1.6.35
+	github.com/ohartwig/s3mail v1.6.43
 	golang.org/x/mobile v0.0.0-20261117202452-47699113848a
 )
 
