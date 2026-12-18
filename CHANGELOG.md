@@ -1,3 +1,10 @@
+## [1.2.36](https://git.ole-hartwig.eu/development/s3mail/ios/compare/v1.2.35...v1.2.36) (2026-12-18)
+
+### :bug: Fixes
+
+* **deps:** update module github.com/aws/aws-sdk-go-v2 to v1.51.1 ([4af8966](https://git.ole-hartwig.eu/development/s3mail/ios/commit/4af896674322a747a05b07cd9fb809a7907dc067))
+* **deps:** update golang.org/x/mobile digest to 8278c22 ([17bacd5](https://git.ole-hartwig.eu/development/s3mail/ios/commit/17bacd5443be73f8d370acb7b99d1081844baf8e))
+
 ## [1.2.35](https://git.ole-hartwig.eu/development/s3mail/ios/compare/v1.2.34...v1.2.35) (2026-12-17)
 
 ### :bug: Fixes
