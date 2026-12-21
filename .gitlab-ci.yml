@@ -126,6 +126,14 @@ include:
         # push, web and api: a run started by hand on main mirrors too - the
         # first fill of the repository on GitHub was exactly that.
         - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH && ($CI_PIPELINE_SOURCE == "push" || $CI_PIPELINE_SOURCE == "web" || $CI_PIPELINE_SOURCE == "api")
+  # Report-only security scanning (I-804): sast:semgrep, deps:audit, config:scan.
+  # Merge requests and default-branch pushes only; nothing needs these jobs.
+  - component: ${CI_SERVER_HOST}/devops/ci-cd-components/test-tools/security-scanning@4
+    rules:
+      - if: $CI_PIPELINE_SOURCE == "merge_request_event" || ($CI_PIPELINE_SOURCE == "push" && $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH)
+    inputs:
+      stage: release
+      blocking: 'false'
 
 stages:
   - test
