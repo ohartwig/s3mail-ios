@@ -1,3 +1,13 @@
+## [1.2.37](https://git.ole-hartwig.eu/development/s3mail/ios/compare/v1.2.36...v1.2.37) (2026-12-23)
+
+### :bug: Fixes
+
+* **deps:** update module github.com/aws/aws-sdk-go-v2 to v1.51.2 ([5d59b9f](https://git.ole-hartwig.eu/development/s3mail/ios/commit/5d59b9f8d737415c118df700a7037bef481bdc12))
+
+### :repeat: Continuous Integrations
+
+* add report-only security scanning (I-804) ([54fee42](https://git.ole-hartwig.eu/development/s3mail/ios/commit/54fee4240f181da175466bfc90f48354c69ed05b))
+
 ## [1.2.36](https://git.ole-hartwig.eu/development/s3mail/ios/compare/v1.2.35...v1.2.36) (2026-12-18)
 
 ### :bug: Fixes
