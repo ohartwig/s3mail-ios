@@ -9,7 +9,7 @@ import UserNotifications
 ///
 /// What arrives says nothing - no sender, no subject, only "look". The app
 /// fetches and decides for itself what, if anything, to put on the screen. The
-/// reason is in koh-infra's mail/push.tf: a notification that carried the
+/// reason is in the infrastructure code: a notification that carried the
 /// subject would hand every subject line to Apple's servers, for a mail client
 /// whose whole point is that the mail stays in a bucket its owner controls.
 ///
