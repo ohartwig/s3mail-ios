@@ -21,7 +21,7 @@ go 1.27.0
 // same revision under the GitLab path, with GOPRIVATE and a login.
 
 require (
-	github.com/aws/aws-sdk-go-v2 v1.51.4
+	github.com/aws/aws-sdk-go-v2 v1.51.5
 	github.com/ohartwig/s3mail v1.6.43
 	golang.org/x/mobile v0.0.0-20261210021432-8278c22f72ca
 )
